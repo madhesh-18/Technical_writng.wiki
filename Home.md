@@ -2,7 +2,7 @@
 
 Here is my Text 
 
-| col1 | col2 | col3 
+| col1 | col2 | col3  ![An image of a bird. ] ()
 --- | --- | --- 
 | col1 | col2 | col3 
 | col1 | col2 | col3 
