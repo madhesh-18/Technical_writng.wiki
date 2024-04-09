@@ -6,7 +6,9 @@ Here is my Text
 --- | --- | --- 
 | col1 | col2 | col3 
 | col1 | col2 | col3 
-![An image of a bird. ] (https://github.com/madhesh-18/Technical_writng/blob/main/horse.JPG)
+
+![An image of a horse](https://github.com/madhesh-18/Technical_writng/blob/main/horse.JPG)
+
 
 | Information type | Description |
  --- | ---
@@ -22,5 +24,4 @@ Here is my Text
 
 Welcome to the Technical_writng wiki!
 
-[madhesh.me18@gmail.com] (mailto: madhesh.me18@gmail.com)
-
+[madhesh](mailto:madhesh@gmail.com)
