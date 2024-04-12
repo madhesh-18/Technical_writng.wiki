@@ -31,6 +31,10 @@ After reading this document you will know how to: set up your mic and speakers, 
  
 **Figure 3. Voice & Video Settings**
 
-3. Select your Input Device (Mic) from the Input Device dropdown menu [Figure 4](#what-is-discord)).
-4. Select your Input Device (Speaker) from the Output Device dropdown menu .
+3. Select your Input Device (Mic) from the Input Device dropdown menu [Figure 4](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat4.JPG).
+4. Select your Input Device (Speaker) from the Output Device dropdown menu [Figure 4](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat4.JPG).
+
+![Figure 4. Input/Output Device Settings](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat4.JPG)
+ 
+**Figure 4. Input/Output Device Settings**
 
