@@ -30,7 +30,7 @@ Here is my Text
 ### VIDEO 
 <div align="left">
     <a href="https://www.youtube.com/watch?v=PSNXoAs2FtQ&t=40154s">
-                  <img src="https://github.com/madhesh-18/Technical_writng/blob/main/horse.JPG" style="width:100%;">
+                  <img src="https://img.youtube.com/vi/PSNXoAs2FtQ&t=40154s/0.jpg" style="width:100%;">
     </a>
 </div>
 
