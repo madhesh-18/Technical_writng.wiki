@@ -48,6 +48,14 @@ While not required to join voice chat, if you intend to talk via voice, mic test
 2. Click **Voice & Video** under App Settings [(Figure 3)](#figure-3).
 3. Click **Let's Check** and start speaking. Press **Stop Testing** to end your mic test.
 
-![Figure 5. Mic test in progress](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat4.JPG)
+![Figure 5. Mic test in progress](https://github.com/madhesh-18/Technical_writng/blob/main/mic%20test.gif)
  
 **Figure 5. Mic test in progress** 
+
+After you speak, your voice will be played back to you through your selected output device.
+
+4. Adjust your **INPUT VOLUME** (mic volume) and **OUTPUT VOLUME** (speaker volume) as necessary.
+
+![Figure 6. Input/Output volume bars](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat5.JPG)
+ 
+**Figure 6. Input/Output volume bars**
