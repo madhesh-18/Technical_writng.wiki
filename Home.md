@@ -1,7 +1,8 @@
+# Table of Content
+
 # Table of Content 
 1. [My Topic Title](#heading-1) 
-
-1.1 [My Topic Sub Title](#heading-2)
+2. [My Topic Sub Title](#heading-2)
 
 
 
