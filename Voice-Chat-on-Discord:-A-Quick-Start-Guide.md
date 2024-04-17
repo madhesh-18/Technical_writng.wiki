@@ -59,3 +59,8 @@ After you speak, your voice will be played back to you through your selected out
 ![Figure 6. Input/Output volume bars](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat5.JPG)
  
 **Figure 6. Input/Output volume bars**
+
+## Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
+
+Choose between your mic activating automatically while you speak or activating through a press of a button.
+
