@@ -4,6 +4,9 @@
 2. [What is Discord Voice Chat?](#what-is-discord-voice-chat)
 3. [How to Set Up Your Mic and Speakers?](#how-to-set-up-your-mic-and-speakers)
 4. [Test Your Mic](#test-your-mic)
+5. [Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)](#choose-how-your-mic-picks-up-your-voice-voice-activity-or-push-to-talk)
+      * [Enable Voice Activity](#enable-voice-activity) 
+      * [Enable Push to Talk](#enable-push-to-talk)
 
 ## What is Discord?
 
@@ -64,3 +67,44 @@ After you speak, your voice will be played back to you through your selected out
 
 Choose between your mic activating automatically while you speak or activating through a press of a button.
 
+| Pick Up/Activation Method | Description |   
+--- | --- | 
+| Voice Activity | Activates mic automatically when user speaks. |  
+| Push to Talk (PPT) | Activates mic on press of a key or shortcut, similar to a walkie-talkie. | 
+
+## Enable Voice Activity
+1. Navigate to **User Settings** [(Figure 2)](#figure-2).
+2. Click **Voice & Video** under App Settings [(Figure 3)](#figure-3).
+3. Select **Voice Activity** under Input Mode.
+
+![Figure 7. Voice Activity](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat6.JPG)
+ 
+**Figure 7. Voice Activity**
+
+4. Ensure your mic is turned on.
+5. Speak into your mic to test input sensitivity (mic sensitivity).
+
+![Figure 8. Mic testing input sensitivity](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat7.JPG)
+ 
+**Figure 8. Mic testing input sensitivity**
+
+## Enable Push to Talk
+1. Navigate to **User Settings** [(Figure 2)](#figure-2).
+2. Click **Voice & Video** under App Settings [(Figure 3)](#figure-3).
+3. Select **Push to Talk** under Input Mode.
+
+![Figure 9. Push to Talk](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat8.JPG)
+ 
+**Figure 9. Push to Talk**
+
+4. Hover over the **keyboard icon** under Shortcut. Click **Edit keybind**. Press a key on your keyboard to bind it as your push to talk button, also known as keybinding, or shortcut. This is the button you hold down to activate your mic while speaking.
+
+![Figure 10. Setting the ALT key as a keybinding or shortcut for Push to Talk](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat9.JPG)
+ 
+**Figure 10. Setting the ALT key as a keybinding or shortcut for Push to Talk.**
+
+5. Adjust the Push to Talk Release Delay bar as necessary. This bar indicates how long your mic remains activated after you stop pressing your keybind.
+
+![Figure 11. Push to Talk Release Delay](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat10.JPG)
+ 
+**Figure 11. Push to Talk Release Delay**
