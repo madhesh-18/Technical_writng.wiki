@@ -1,3 +1,7 @@
+> Disclaimer: This is example software documentation and help content on GitHub Wiki for Melody Plan's technical writing portfolio. Melody Plan is not affiliated with Discord in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of January 21, 2023.
+
+Read Time: 5-8 minutes
+
 # Table of Contents
 
 1. [What is Discord?](#what-is-discord) 
@@ -7,6 +11,8 @@
 5. [Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)](#choose-how-your-mic-picks-up-your-voice-voice-activity-or-push-to-talk)
       * [Enable Voice Activity](#enable-voice-activity) 
       * [Enable Push to Talk](#enable-push-to-talk)
+6. [Join a Voice Channel](#join-a-voice-channel)
+7. [Additional Quick Toggles](#additional-quick-toggles)
 
 ## What is Discord?
 
@@ -108,3 +114,27 @@ Choose between your mic activating automatically while you speak or activating t
 ![Figure 11. Push to Talk Release Delay](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat10.JPG)
  
 **Figure 11. Push to Talk Release Delay**
+
+## Join a Voice Channel
+
+To join a voice channel you must be part of a Discord server with a voice channel you have access to. Learn how to join servers [here](https://support.discord.com/hc/en-us/articles/360034842871-How-do-I-join-a-server-). Voice channels are indicated by a speaker icon. If there is a lock on a speaker, you do not have permission to join that channel without administrator consent.
+
+![Figure 12. Voice channel's indicaitions](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat11.JPG)
+ 
+**Figure 12. Voice channel's indicaitions**
+
+1. Click a channel with a speaker icon.
+2. Chat!
+3. Click Disconnect to leave the channel.
+
+![Figure 13. Location of disconnect button](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat12.JPG)
+ 
+**Figure 13. Location of disconnect button**
+
+## Additional Quick Toggles
+
+![Figure 14.Locations of quick toggles to mute/unmute and deafen/undeafen](https://github.com/madhesh-18/Technical_writng/blob/main/Discord%20chat13.JPG)
+ 
+**Figure 14. Locations of quick toggles to mute/unmute and deafen/undeafen**
+
+> Disclaimer: This is example software documentation and help content on GitHub Wiki for Melody Plan's technical writing portfolio. Melody Plan is not affiliated with Discord in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of January 21, 2023.
